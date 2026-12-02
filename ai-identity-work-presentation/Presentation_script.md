@@ -1,6 +1,6 @@
 # AI and Identity Work: presentation script
 
-Lyinder Swale, NOVA IMS. Working draft of what I say on each slide of `AI_and_Identity_Work_Swale_v9.pptx`. About 10 minutes, followed by 10 minutes of discussion.
+Lyinder Swale, NOVA IMS. Working draft of what I say on each slide of `AI_and_Identity_Work_Swale_v10.pptx`. About 10.5 minutes, followed by 10 minutes of discussion.
 
 | Slides | Time |
 |---|---|
@@ -12,7 +12,8 @@ Lyinder Swale, NOVA IMS. Working draft of what I say on each slide of `AI_and_Id
 | 7: Discussion | 1.75 minutes |
 | 8: Critical evaluation | 1 minute |
 | 9: My research | 1.5 minutes |
-| 10: Conclusion | 40 seconds |
+| 10: My PhD, three studies | 40 seconds |
+| 11: Conclusion | 40 seconds |
 
 ---
 
@@ -114,7 +115,17 @@ And there's a real gap here: in my review, only 5 out of 93 quantitative studies
 
 *Pause after "5 out of 93".*
 
-## Slide 10: Conclusion (about 40 seconds)
+## Slide 10: My PhD, three studies (about 40 seconds)
+
+Here's how my PhD fits together. In the first study, I'm doing a weight analysis and meta-analysis of 93 quantitative papers on how workers use AI. It shows which predictors matter most, and it's where I found the gap: only 5 of them look at identity.
+
+In the second study, I'll interview academic researchers to see how contesting, compromising and connecting show up in their work. That will help me write the survey questions.
+
+And in the third study, I'll run a survey with researchers over three waves and test the full model, comparing early-career and senior researchers. Building the scale for the three strategies could also become a paper on its own.
+
+*Point to each card in turn, and pause on Study 3.*
+
+## Slide 11: Conclusion (about 40 seconds)
 
 So, to wrap up. AI threatens professional identity through autonomy, authority and expertise. Professionals respond by contesting, compromising and connecting, and they keep moving between the three. And instead of settling into a new identity, their identity fragments, which challenges what most identity research assumes.
 
