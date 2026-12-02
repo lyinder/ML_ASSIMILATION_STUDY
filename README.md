@@ -1,5 +1,11 @@
 # Stack Overflow Developer Survey 2023–2026: AI questions (harmonised)
 
+> **Also in this repository: AI and Identity Work presentation.** The folder [`ai-identity-work-presentation/`](ai-identity-work-presentation/) holds Lyinder Swale's NOVA IMS PhD course presentation on the paper her research builds on: Ahuja, Pemer & Mastio (2026), "AI and identity work", *Information and Organization* 36, 100626. It contains the presentation with speaker notes, a PDF copy and the paper itself (open access, CC BY 4.0). Direct links:
+> - Presentation (PowerPoint): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v6.pptx
+> - Presentation (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v6.pdf
+> - Paper (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf
+> - Raw paper PDF, for tools that read files directly: https://raw.githubusercontent.com/lyinder/ml_assimilation_study/main/ai-identity-work-presentation/Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf
+
 This dataset comes from the [Stack Overflow Developer Survey](https://survey.stackoverflow.co/), an online survey of developers that Stack Overflow runs every year and publishes as open data under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). I combined the three editions that ask about AI, 2023, 2024 and 2025, into one file. The 2026 edition is described separately below, because many of its questions changed.
 
 The file has 203,812 responses: 89,184 from 2023, 65,437 from 2024 and 49,191 from 2025. The group I plan to study is professional developers living in the EU: 23,788 in 2023, 15,690 in 2024 and 9,758 in 2025.
