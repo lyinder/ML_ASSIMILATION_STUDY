@@ -1,8 +1,8 @@
 # Stack Overflow Developer Survey 2023–2026: AI questions (harmonised)
 
 > **Also in this repository: AI and Identity Work presentation.** The folder [`ai-identity-work-presentation/`](ai-identity-work-presentation/) holds Lyinder Swale's NOVA IMS PhD course presentation on the paper her research builds on: Ahuja, Pemer & Mastio (2026), "AI and identity work", *Information and Organization* 36, 100626. It contains the presentation with speaker notes, a PDF copy and the paper itself (open access, CC BY 4.0). Direct links:
-> - Presentation (PowerPoint): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v8.pptx
-> - Presentation (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v8.pdf
+> - Presentation (PowerPoint): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v9.pptx
+> - Presentation (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v9.pdf
 > - Paper (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf
 > - Presentation script (what to say on each slide, plus likely questions): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/Presentation_script.md
 > - Raw paper PDF, for tools that read files directly: https://raw.githubusercontent.com/lyinder/ml_assimilation_study/main/ai-identity-work-presentation/Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf
