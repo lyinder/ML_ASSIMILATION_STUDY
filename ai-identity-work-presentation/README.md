@@ -6,6 +6,7 @@ Course presentation by Lyinder Swale (PhD in Information Management, NOVA IMS) o
 
 - `AI_and_Identity_Work_Swale_v6.pptx`: the presentation, with speaker notes
 - `AI_and_Identity_Work_Swale_v6.pdf`: PDF copy of the presentation
+- `Presentation_script.md`: what I say on each slide, with likely questions
 - `Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf`: the paper
 
 ## Paper

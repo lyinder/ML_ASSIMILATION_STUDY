@@ -4,6 +4,7 @@
 > - Presentation (PowerPoint): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v6.pptx
 > - Presentation (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v6.pdf
 > - Paper (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf
+> - Presentation script (what to say on each slide, plus likely questions): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/Presentation_script.md
 > - Raw paper PDF, for tools that read files directly: https://raw.githubusercontent.com/lyinder/ml_assimilation_study/main/ai-identity-work-presentation/Ahuja_Pemer_Mastio_2026_AI_and_identity_work.pdf
 
 This dataset comes from the [Stack Overflow Developer Survey](https://survey.stackoverflow.co/), an online survey of developers that Stack Overflow runs every year and publishes as open data under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). I combined the three editions that ask about AI, 2023, 2024 and 2025, into one file. The 2026 edition is described separately below, because many of its questions changed.
