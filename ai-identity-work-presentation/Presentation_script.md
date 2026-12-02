@@ -1,6 +1,6 @@
 # AI and Identity Work: presentation script
 
-Lyinder Swale, NOVA IMS. Working draft of what I say on each slide of `AI_and_Identity_Work_Swale_v6.pptx`. About 10 minutes, followed by 10 minutes of discussion.
+Lyinder Swale, NOVA IMS. Working draft of what I say on each slide of `AI_and_Identity_Work_Swale_v7.pptx`. About 10 minutes, followed by 10 minutes of discussion.
 
 | Slides | Time |
 |---|---|
