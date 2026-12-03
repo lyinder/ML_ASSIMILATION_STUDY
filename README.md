@@ -1,5 +1,10 @@
 # Stack Overflow Developer Survey 2023–2026: AI questions (harmonised)
 
+> **Also in this repository: PhD research proposal (draft).** The folder [`research-proposal/`](research-proposal/) holds the draft Research Seminar I proposal, "When Expertise Meets AI: Occupational Identity, Identity Work and Researchers' Assimilation of Generative AI":
+> - Proposal (Word): https://github.com/lyinder/ml_assimilation_study/blob/main/research-proposal/RS1_Proposal_Swale_20260007_DRAFT.docx
+> - Proposal (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/research-proposal/RS1_Proposal_Swale_20260007_DRAFT.pdf
+> - Raw PDF, for tools that read files directly: https://raw.githubusercontent.com/lyinder/ml_assimilation_study/main/research-proposal/RS1_Proposal_Swale_20260007_DRAFT.pdf
+
 > **Also in this repository: AI and Identity Work presentation.** The folder [`ai-identity-work-presentation/`](ai-identity-work-presentation/) holds Lyinder Swale's NOVA IMS PhD course presentation on the paper her research builds on: Ahuja, Pemer & Mastio (2026), "AI and identity work", *Information and Organization* 36, 100626. It contains the presentation with speaker notes, a PDF copy and the paper itself (open access, CC BY 4.0). Direct links:
 > - Presentation (PowerPoint): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v10.pptx
 > - Presentation (PDF): https://github.com/lyinder/ml_assimilation_study/blob/main/ai-identity-work-presentation/AI_and_Identity_Work_Swale_v10.pdf
