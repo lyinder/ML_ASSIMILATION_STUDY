@@ -63,9 +63,19 @@ Working title of the Research Seminar I proposal: *When Expertise Meets AI: Occu
 | Zotero/RIS import of the 93 papers (no abstracts, because the repo is public) | `literature-review/Final_93_papers.ris` |
 | Original coded meta-analysis table, beta version (767 relationships, 94 datasets, because paper 365 has a China and a UK sample) | `literature-review/Meta_analysis_table_93_papers.xlsx` |
 | **Revised coding after a sceptical audit (use this one)** | `literature-review/Meta_analysis_table_revised.xlsx` and `C:\Users\lyind\OneDrive\PhD Files\Meta_analysis_table_revised.xlsx` |
+| **PDF location of each of the 93 papers** | `literature-review/pdf_locations_93.csv` |
 | Weight and meta-analysis method paper used as the template (Cavalcanti et al. 2022) | `C:\Users\lyind\OneDrive\PhD Files\Weight and Meta Analysis Oliveira.pdf` |
 
-The PDFs of the 93 papers are **not** stored anywhere in the repo or in OneDrive. Open them through the DOI links in `literature-review/README.md`, using the NOVA library or VPN for paywalled ones.
+### Where the PDFs are
+
+All 93 PDFs are on Lyinder's Windows PC (checked 6 Dec 2026):
+
+- **76 are in Zotero storage:** `C:\Users\lyind\Zotero\storage\<8-character key>\<Author - Year - Title>.pdf`
+- **17 are in Downloads:** `C:\Users\lyind\Downloads\`. Their files are named by DOI (`WMA_10.1007_...pdf`, `s10639-...pdf`) or by publisher code (`1-s2.0-...-main.pdf`, `dsl_2023_60.pdf`, `manuscript_jchrm0831.pdf`).
+
+The exact path of every paper, keyed by review ID, is in **`literature-review/pdf_locations_93.csv`** (a copy is in OneDrive PhD Files). Join it to the coded table on `Review ID` / `ID`. Paper 365 has two samples (365-CN and 365-UK) in one PDF.
+
+The PDFs themselves are not in the repo, because it is public and most of them are paywalled. Downloads also holds other WMA_ PDFs that did not make the final 93; trust the CSV, not the folder.
 
 ### Sample facts
 
@@ -203,7 +213,7 @@ The gap: the papers that model threat treat it as an outcome of adoption, and no
 
 ## 6. Suggested next steps
 
-1. Check the flagged rows against the PDFs, starting with papers 42, 978, 1133, 337 and 332.
+1. Check the flagged rows against the PDFs (paths in `literature-review/pdf_locations_93.csv`), starting with papers 42, 978, 1133, 337 and 332.
 2. Decide with the supervisors on organisation-level papers and direction-checked weights. Then update proposal Table 1 and section 2.2.
 3. Run the random-effects meta-analysis on the joined r, with and without the β-only papers and the |β| > .50 estimates as sensitivity checks.
 4. Extend the search beyond Scopus (e.g. Web of Science) and retrieve the 49 paywalled papers.
