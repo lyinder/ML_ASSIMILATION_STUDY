@@ -1,5 +1,7 @@
 # Stack Overflow Developer Survey 2023–2026: AI questions (harmonised)
 
+> **Start here for the PhD project:** [`HANDOFF.md`](HANDOFF.md) summarises the whole project (thesis model, the 93-paper meta-analysis files, the coding audit, the proposal and next steps).
+
 > **Also in this repository: the 93 papers of the weight and meta-analysis.** The folder [`literature-review/`](literature-review/) lists every paper with a DOI link, plus a Zotero import file and the coded meta-analysis table: https://github.com/lyinder/ml_assimilation_study/tree/main/literature-review
 
 > **Also in this repository: PhD research proposal (draft).** The folder [`research-proposal/`](research-proposal/) holds the draft Research Seminar I proposal, "When Expertise Meets AI: Occupational Identity, Identity Work and Researchers' Assimilation of Generative AI":
